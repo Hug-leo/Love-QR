@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/hug/**)",
+      "Bash(command -v fnm)",
+      "Bash(command -v volta)",
+      "Read(//usr/local/bin/**)",
+      "Bash(apt list *)",
+      "Bash(sudo -n true)",
+      "Bash(sudo apt-get update)",
+      "Bash(sudo apt-get install -y nodejs npm)",
+      "Bash(curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh)",
+      "Bash(bash)",
+      "Bash(pkill -f \"vite.*--port 5175\")",
+      "Bash(pkill -f \"vite.*--port 5176\")"
+    ]
+  }
+}
